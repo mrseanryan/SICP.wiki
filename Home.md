@@ -4,3 +4,7 @@ Welcome to the SICP wiki!
 
 * [ ] how to destructure a list?
 
+# TODOs
+
+* [ ] refactor to closures 
+
