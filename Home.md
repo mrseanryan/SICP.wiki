@@ -15,6 +15,8 @@ Welcome to the SICP wiki!
 
 - `(apply fun args)` can be used instead (at least in Racket)
 
+* [ ] try racket unit tests - https://docs.racket-lang.org/rackunit/
+
 # TODOs
 
 * [ ] refactor to closures (early exercises, where using closure can reduce the number of params - ex 1.7?)
