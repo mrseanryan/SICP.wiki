@@ -11,9 +11,10 @@ Welcome to the SICP wiki!
 
 - this does not seem to be supported by `mit-scheme` at least without libraries or macros.
 
-- it DOES seem to be supported by Chicken and Racket
+- it DOES seem to be supported by Chicken and Racket?
+
+- `(apply fun args)` can be used instead (at least in Racket)
 
 # TODOs
 
-* [ ] refactor to closures 
-
+* [ ] refactor to closures (early exercises, where using closure can reduce the number of params - ex 1.7?)
