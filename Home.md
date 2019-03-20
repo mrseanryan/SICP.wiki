@@ -15,6 +15,8 @@ Welcome to the SICP wiki!
 
 - `(apply fun args)` can be used instead (at least in Racket)
 
+* [ ]  try racket 'SICP profile' - https://docs.racket-lang.org/sicp-manual/
+
 * [ ] try racket unit tests - https://docs.racket-lang.org/rackunit/
 
 # TODOs
