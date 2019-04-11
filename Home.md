@@ -5,6 +5,12 @@ Welcome to the SICP wiki!
 - mit-scheme - pretty basic - https://www.gnu.org/software/mit-scheme/
 - racket - the most complete implementation? - https://racket-lang.org/
 
+# Scheme language notes
+
+- special forms (that 'bypass' applicative order, so are 'lazily' evaluated)
+
+https://www.gnu.org/software/mit-scheme/documentation/mit-scheme-ref/Special-Forms.html
+
 # Questions
 
 * [x] how to destructure a list?
