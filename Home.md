@@ -21,9 +21,9 @@ https://www.gnu.org/software/mit-scheme/documentation/mit-scheme-ref/Special-For
 
 - `(apply fun args)` can be used instead (at least in Racket)
 
-* [ ]  try racket 'SICP profile' - https://docs.racket-lang.org/sicp-manual/
+* [x]  try racket 'SICP profile' - https://docs.racket-lang.org/sicp-manual/
 
-* [ ] try racket unit tests - https://docs.racket-lang.org/rackunit/
+* [x] try racket unit tests - https://docs.racket-lang.org/rackunit/
 
 # TODOs
 
