@@ -29,4 +29,4 @@ https://www.gnu.org/software/mit-scheme/documentation/mit-scheme-ref/Special-For
 
 * [ ] refactor to closures (early exercises, where using closure can reduce the number of params - ex 1.7?)
 
-* [ ] repeat ex1.12 - try the factorial approach: https://stackoverflow.com/questions/25096781/tail-recursive-pascal-triangle-in-scheme
+* [x] repeat ex1.12 - try the factorial approach: https://stackoverflow.com/questions/25096781/tail-recursive-pascal-triangle-in-scheme
